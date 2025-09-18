@@ -1,0 +1,29 @@
+# Dependências do Projeto Agno VLM Agent
+
+# Framework Agno
+agno[all]>=0.3.0
+
+# Ollama client para interação com modelos
+ollama>=0.2.1
+
+# Requests para requisições HTTP
+requests>=2.31.0
+
+# Pydantic para validação de dados
+pydantic>=2.5.0
+
+# Rich para interface de terminal melhorada
+rich>=13.7.0
+
+# Pillow para processamento de imagens
+Pillow>=10.0.0
+
+# Base64 e outros utilitários
+python-multipart>=0.0.6
+
+# Logging estruturado
+structlog>=23.2.0
+
+# Async utilities
+asyncio-mqtt>=0.13.0
+aiofiles>=23.2.0
